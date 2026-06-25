@@ -1,0 +1,22 @@
+<svg width="520" height="200" viewBox="0 0 520 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="BonaCar Multimarcas">
+  <!-- Stylized car silhouette swoosh -->
+  <g fill="currentColor">
+    <path d="M104 78
+             C150 40 214 30 286 34
+             C346 38 392 52 432 76
+             C420 70 402 64 380 60
+             C420 66 446 78 462 92
+             L452 92
+             C432 76 398 64 352 58
+             C300 51 236 53 186 72
+             C158 82 132 92 112 100
+             C118 90 124 84 132 78
+             C122 80 112 82 104 86
+             Z"/>
+    <!-- subtle underline ground line -->
+    <rect x="96" y="106" width="372" height="3" rx="1.5" opacity="0.55"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="92" y="168" font-family="Anton, Arial Narrow, sans-serif" font-size="74" letter-spacing="4" fill="currentColor">BONA</text>
+  <text x="312" y="168" font-family="Anton, Arial Narrow, sans-serif" font-size="74" letter-spacing="4" fill="currentColor">CAR</text>
+</svg>

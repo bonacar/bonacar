@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página não encontrada — BonaCar Multimarcas</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#0a0a0c" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/anton-latin.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/sora-latin-var.woff2" crossorigin />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="page-fill">
+  <header class="site-header site-header--solid">
+    <div class="container">
+      <a class="brand" href="/" aria-label="BonaCar Multimarcas - início">
+        <img class="brand__img" src="/assets/logo.png" alt="BonaCar Multimarcas" width="503" height="136" />
+      </a>
+    </div>
+  </header>
+
+  <main class="err">
+    <p class="eyebrow" style="justify-content:center">Ops, saímos da rota</p>
+    <div class="err__code">4<span class="accent">0</span>4</div>
+    <h1>Esta página deu uma volta no quarteirão</h1>
+    <p>O endereço que você procura não existe ou foi movido. Mas relaxa — a gente
+      te ajuda a encontrar o carro dos seus sonhos.</p>
+    <div class="err__actions">
+      <a href="/" class="btn btn--primary">Voltar para a home
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.41-1.41L16.17 13H4v-2h12.17l-4.58-4.59z"/></svg>
+      </a>
+      <a href="https://wa.me/5554999675012?text=Ol%C3%A1!%20Encontrei%20o%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" class="btn btn--outline">Falar no WhatsApp</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__bottom" style="border-top:0">
+      <p>© <span id="year"></span> BonaCar Multimarcas · Caxias do Sul – RS.</p>
+      <p class="footer__credit"><a href="/privacidade.html">Política de Privacidade</a></p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
