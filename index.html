@@ -35,10 +35,10 @@
   <meta name="twitter:description" content="Procedência garantida, financiamento próprio e troca. Caxias do Sul - RS." />
   <meta name="twitter:image" content="https://bonacar.vercel.app/assets/img/og.jpg" />
 
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="/assets/favicon.svg" />
-  <link rel="preload" as="image" href="/assets/img/hero-mobile.jpg" media="(max-width: 760px)" fetchpriority="high" />
-  <link rel="preload" as="image" href="/assets/img/hero.jpg" media="(min-width: 761px)" fetchpriority="high" />
+  <link rel="icon" href="/assets/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="preload" as="image" href="/assets/img/hero-mobile.webp" type="image/webp" media="(max-width: 760px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="/assets/img/hero.webp" type="image/webp" media="(min-width: 761px)" fetchpriority="high" />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/anton-latin.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/sora-latin-var.woff2" crossorigin />
   <link rel="stylesheet" href="css/styles.css" />
@@ -60,19 +60,18 @@
     "areaServed": "Caxias do Sul e região - RS",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Rua Governador Euclides Triches, 5656 - São Cristóvão",
+      "streetAddress": "RST 453, 4380 - Desvio Rizzo",
       "addressLocality": "Caxias do Sul",
       "addressRegion": "RS",
-      "postalCode": "95050-680",
       "addressCountry": "BR"
     },
-    "geo": { "@type": "GeoCoordinates", "latitude": -29.1685, "longitude": -51.1796 },
     "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:30", "closes": "18:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:30", "closes": "19:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:30", "closes": "12:00" }
     ],
     "sameAs": [
       "https://www.instagram.com/bonacarmultimarcas/",
+      "https://www.facebook.com/bonacarmultimarcas",
       "https://www.bonacarmultimarcas.com.br/"
     ]
   }
@@ -90,30 +89,19 @@
   <section class="hero" id="top">
     <div class="hero__media" aria-hidden="true"></div>
 
-    <!-- widgets flutuantes sobre a imagem -->
-    <div class="hero__floats" aria-hidden="true">
-      <div class="float-card">
-        <div class="float-card__top">
-          <span class="float-card__stars">★★★★★</span>
-        </div>
-        <p class="float-card__num">4,9</p>
-        <p>Clientes satisfeitos com o atendimento BonaCar</p>
-      </div>
-      <div class="float-card">
-        <div class="float-card__top">
-          <span class="float-card__ic">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1l9 4v6c0 5-3.8 9.7-9 11-5.2-1.3-9-6-9-11V5l9-4zm-1 14l6-6-1.4-1.4L11 12.2 8.4 9.6 7 11l4 4z"/></svg>
-          </span>
-          <div><strong>Crédito aprovado</strong><br /><small>em poucos minutos</small></div>
-        </div>
-      </div>
-    </div>
-
     <div class="container hero__inner">
       <a class="hero__brand reveal" href="#top" aria-label="BonaCar Multimarcas">
-        <img class="brand__img" src="/assets/logo.png" alt="BonaCar Multimarcas" width="503" height="136" />
+        <picture>
+          <source srcset="/assets/logo.webp" type="image/webp" />
+          <img class="brand__img" src="/assets/logo.png" alt="BonaCar Multimarcas" width="1000" height="143" />
+        </picture>
       </a>
       <p class="eyebrow reveal">Caxias do Sul · Rio Grande do Sul</p>
+      <div class="hero__rating reveal">
+        <span class="hero__rating-stars" aria-hidden="true">★★★★★</span>
+        <strong>4,9</strong>
+        <span class="hero__rating-txt">Clientes satisfeitos com o atendimento BonaCar</span>
+      </div>
       <h1 class="hero__title reveal">
         Seminovos com <span class="chrome">qualidade</span><br />
         e de <span class="accent">procedência</span>.
@@ -154,11 +142,10 @@
           Falar no WhatsApp
         </a>
       </div>
-    </div>
 
-    <!-- logos das marcas flutuando no rodapé do hero -->
-    <div class="hero__marquee" aria-label="Trabalhamos com as principais marcas">
-      <div class="marquee__viewport">
+      <!-- logos das marcas — abaixo do botão, parte do conteúdo do hero -->
+      <div class="hero__marquee reveal" aria-label="Trabalhamos com as principais marcas">
+        <div class="marquee__viewport">
       <div class="marquee__track" aria-hidden="true">
       <img class="marquee__logo" src="assets/brands/volkswagen.svg" alt="Volkswagen" loading="lazy" width="38" height="38" />
       <img class="marquee__logo" src="assets/brands/chevrolet.svg" alt="Chevrolet" loading="lazy" width="38" height="38" />
@@ -180,6 +167,7 @@
       <img class="marquee__logo" src="assets/brands/jeep.svg" alt="" aria-hidden="true" loading="lazy" width="38" height="38" />
       <img class="marquee__logo" src="assets/brands/renault.svg" alt="" aria-hidden="true" loading="lazy" width="38" height="38" />
       <img class="marquee__logo" src="assets/brands/peugeot.svg" alt="" aria-hidden="true" loading="lazy" width="38" height="38" />
+          </div>
         </div>
       </div>
     </div>
@@ -233,7 +221,10 @@
   <section class="section" id="empresa">
     <div class="container empresa">
       <div class="empresa__media reveal">
-        <img src="/assets/img/empresa.jpg" alt="Veículo seminovo em destaque na loja da BonaCar Multimarcas em Caxias do Sul" loading="lazy" decoding="async" width="900" height="600" />
+        <picture>
+          <source srcset="/assets/img/empresa.webp" type="image/webp" />
+          <img src="/assets/img/empresa.jpg" alt="Veículo seminovo em destaque na loja da BonaCar Multimarcas em Caxias do Sul" loading="lazy" decoding="async" width="900" height="600" />
+        </picture>
       </div>
       <div class="empresa__text reveal">
         <p class="eyebrow">A Empresa</p>
@@ -271,29 +262,29 @@
     <div class="container">
       <header class="section__head reveal">
         <p class="eyebrow">Onde nos encontrar</p>
-        <h2 class="section__title">Duas unidades em Caxias do Sul</h2>
+        <h2 class="section__title">Atendimento em Caxias do Sul</h2>
       </header>
 
       <div class="grid-units">
         <article class="unit reveal">
-          <span class="unit__pin">Matriz</span>
-          <h3>São Cristóvão</h3>
-          <p>Rua Governador Euclides Triches, 5656<br />Bairro São Cristóvão · CEP 95050-680<br />Caxias do Sul – RS</p>
-          <a class="unit__map" href="https://www.google.com/maps/search/?api=1&query=Rua+Governador+Euclides+Triches+5656+Caxias+do+Sul+RS" target="_blank" rel="noopener">Ver no mapa →</a>
-        </article>
-
-        <article class="unit reveal">
-          <span class="unit__pin">Filial</span>
+          <span class="unit__pin">Loja em operação</span>
           <h3>Santa Catarina</h3>
           <p>Rua Jacó Brunetta, 1892<br />Bairro Santa Catarina · CEP 95030-390<br />Caxias do Sul – RS</p>
           <a class="unit__map" href="https://www.google.com/maps/search/?api=1&query=Rua+Jac%C3%B3+Brunetta+1892+Caxias+do+Sul+RS" target="_blank" rel="noopener">Ver no mapa →</a>
+        </article>
+
+        <article class="unit reveal">
+          <span class="unit__pin">Unidade principal</span>
+          <h3>Desvio Rizzo</h3>
+          <p>RST 453, 4380<br />Bairro Desvio Rizzo<br />Caxias do Sul – RS</p>
+          <a class="unit__map" href="https://maps.app.goo.gl/RF7T33fyPkKr8jSr9" target="_blank" rel="noopener">Ver no mapa →</a>
         </article>
 
         <article class="unit unit--hours reveal">
           <span class="unit__pin">Horário</span>
           <h3>Atendimento</h3>
           <ul class="hours">
-            <li><span>Segunda a Sexta</span><b>08:30 – 18:30</b></li>
+            <li><span>Segunda a Sexta</span><b>08:30 – 19:00</b></li>
             <li><span>Sábado</span><b>08:30 – 12:00</b></li>
             <li><span>Domingo</span><b>Fechado</b></li>
           </ul>
@@ -308,14 +299,17 @@
     <div class="container footer__inner">
       <div class="footer__brand">
         <a class="brand footer__brandlogo" href="#top" aria-label="BonaCar Multimarcas">
-          <img class="brand__img" src="/assets/logo.png" alt="BonaCar Multimarcas" width="503" height="136" />
+          <picture>
+            <source srcset="/assets/logo.webp" type="image/webp" />
+            <img class="brand__img" src="/assets/logo.png" alt="BonaCar Multimarcas" width="1000" height="143" loading="lazy" decoding="async" />
+          </picture>
         </a>
         <p>Seminovos com qualidade e de procedência. O carro dos seus sonhos, em Caxias do Sul – RS.</p>
         <div class="footer__social">
           <a href="https://www.instagram.com/bonacarmultimarcas/" target="_blank" rel="noopener" aria-label="Instagram">
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.07 1.2.05 1.8.25 2.2.42.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.17.4.37 1 .42 2.2.06 1.2.07 1.6.07 4.8s0 3.6-.07 4.8c-.05 1.2-.25 1.8-.42 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.17-1 .37-2.2.42-1.2.06-1.6.07-4.8.07s-3.6 0-4.8-.07c-1.2-.05-1.8-.25-2.2-.42-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.17-.4-.37-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.8c.05-1.2.25-1.8.42-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.17 1-.37 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.07-.9.04-1.4.2-1.7.32-.43.17-.74.37-1.06.7-.32.3-.52.6-.7 1.05-.12.3-.28.8-.32 1.7C3.25 8.5 3.24 8.9 3.24 12s0 3.5.07 4.7c.04.9.2 1.4.32 1.7.17.43.37.74.7 1.06.3.32.6.52 1.05.7.3.12.8.28 1.7.32 1.2.06 1.6.07 4.7.07s3.5 0 4.7-.07c.9-.04 1.4-.2 1.7-.32.43-.17.74-.37 1.06-.7.32-.3.52-.6.7-1.05.12-.3.28-.8.32-1.7.06-1.2.07-1.6.07-4.7s0-3.5-.07-4.7c-.04-.9-.2-1.4-.32-1.7a2.8 2.8 0 00-.7-1.06 2.8 2.8 0 00-1.05-.7c-.3-.12-.8-.28-1.7-.32C15.5 4 15.1 4 12 4zm0 3.06A4.94 4.94 0 1112 17a4.94 4.94 0 010-9.88zm0 1.8a3.14 3.14 0 100 6.28 3.14 3.14 0 000-6.28zm5.15-.95a1.15 1.15 0 110 2.3 1.15 1.15 0 010-2.3z"/></svg>
           </a>
-          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+          <a href="https://www.facebook.com/bonacarmultimarcas" target="_blank" rel="noopener" aria-label="Facebook">
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.45 2.9h-2.35v7A10 10 0 0022 12z"/></svg>
           </a>
           <a href="https://wa.me/5554999675012?text=Ol%C3%A1!%20Encontrei%20o%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="WhatsApp">
@@ -325,19 +319,9 @@
       </div>
 
       <div class="footer__col">
-        <h4>Navegação</h4>
-        <a href="#estoque">Estoque</a>
-        <a href="#diferenciais">Diferenciais</a>
-        <a href="#financiamento">Financiamento</a>
-        <a href="#empresa">A Empresa</a>
-        <a href="#unidades">Unidades</a>
-      </div>
-
-      <div class="footer__col">
         <h4>Fale conosco</h4>
         <a href="https://wa.me/5554999675012?text=Ol%C3%A1!%20Encontrei%20o%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">(54) 99967-5012</a>
-        <a href="mailto:contato@bonacarmultimarcas.com.br">contato@bonacarmultimarcas.com.br</a>
-        <p class="footer__small">Seg a Sex · 08:30–18:30<br />Sáb · 08:30–12:00</p>
+        <p class="footer__small">Seg a Sex · 08:30–19:00<br />Sáb · 08:30–12:00</p>
       </div>
     </div>
 
